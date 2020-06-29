@@ -6,7 +6,7 @@ Aqui você vai encontrar informações de como gerar a sua assinatura e adiciona
 3. [Feedback](#feedback)
 ### Criando a assinatura
 
- 1. Acesse a página do [Gerador de assinaturas](https://assinatura.solucaut.com.br)![image](https://user-images.githubusercontent.com/23709916/85935556-94583480-b8c8-11ea-984a-e4b751462e71.png)
+ 1. Acesse a página do [Gerador de assinaturas](https://assinatura.solucaut.com.br)![IMAGEM SITE](https://user-images.githubusercontent.com/23709916/86029352-70e8d300-ba09-11ea-90a2-b68011b31ba8.png)
  
  2. Preencha com suas informações
  3.  Verifique e clique em `Copiar para a área de Transferência`
